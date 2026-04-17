@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deadlock Backend</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px;
+      font-family: Arial, sans-serif;
+      background: #10141c;
+      color: #f5f7fb;
+    }
+
+    .box {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #171d28;
+      border: 1px solid #2b3445;
+      border-radius: 16px;
+      padding: 24px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    code {
+      background: #0b0f16;
+      padding: 4px 8px;
+      border-radius: 8px;
+    }
+
+    ul {
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Deadlock Backend API</h1>
+    <p>Серверная часть успешно запущена.</p>
+
+    <h2>Доступные маршруты</h2>
+    <ul>
+      <li><code>/docs</code> — Swagger UI</li>
+      <li><code>/api/heroes</code> — список героев</li>
+      <li><code>/api/news</code> — список новостей</li>
+    </ul>
+
+    <p>Далее frontend можно подключить к этим маршрутам через fetch API.</p>
+  </div>
+</body>
+</html>

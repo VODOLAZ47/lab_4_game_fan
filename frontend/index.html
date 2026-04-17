@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deadlock Portal</title>
+  <meta
+    name="description"
+    content="Фан-сайт по игре Deadlock: герои, новости, режимы, доступ и обновления."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="Deadlock Portal">
+        <span class="logo__mark"></span>
+        <span class="logo__text">Deadlock Portal</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about">Об игре</a>
+        <a href="#heroes">Герои</a>
+        <a href="#news">Новости</a>
+        <a href="#access">Доступ</a>
+      </nav>
+
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="Переключить тему"
+        data-theme-toggle
+      >
+        ☼
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Valve • Hero Shooter • Early Development</p>
+          <h1>Deadlock — мрачный PvP-мир, где магия сталкивается с огневой мощью</h1>
+          <p class="hero__text">
+            Информационный сайт о Deadlock: герои, ключевые особенности, последние
+            новости и ориентир для будущего подключения к базе данных и API.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#heroes">Смотреть героев</a>
+            <a class="btn btn--ghost" href="#news">Новости проекта</a>
+          </div>
+
+          <ul class="hero__stats" role="list">
+            <li>
+              <strong>6v6</strong>
+              <span>Командные матчи</span>
+            </li>
+            <li>
+              <strong>MOBA</strong>
+              <span>Линии и контроль карты</span>
+            </li>
+            <li>
+              <strong>Valve</strong>
+              <span>Ранняя разработка</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__panel">
+          <div class="status-card">
+            <span class="status-card__label">Статус</span>
+            <h2>Игра в ранней разработке</h2>
+            <p>
+              Deadlock представлена в Steam как многопользовательская игра в ранней
+              стадии разработки.
+            </p>
+          </div>
+
+          <div class="status-card status-card--accent">
+            <span class="status-card__label">Концепция сайта</span>
+            <p>
+              На следующем этапе этот интерфейс будет подключён к backend-приложению,
+              API и базе данных в Docker.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Об игре</p>
+          <h2>Что мы знаем о Deadlock</h2>
+        </div>
+
+        <div class="info-grid">
+          <article class="card">
+            <h3>Формат</h3>
+            <p>
+              Deadlock позиционируется как многопользовательская игра Valve в ранней
+              разработке, а в профильных описаниях проект связывают с форматом
+              hero-based MOBA shooter.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Платформа</h3>
+            <p>
+              Основная официальная точка входа для пользователей — страница игры в
+              Steam, где публикуется статус проекта и доступ к игре.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Идея сайта</h3>
+            <p>
+              Наш frontend станет пользовательским интерфейсом для просмотра героев,
+              новостей, фильтрации данных и дальнейших CRUD-операций после подключения
+              к серверной части.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="heroes">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Герои</p>
+          <h2>Список героев из базы данных</h2>
+        </div>
+
+        <div class="cards-grid" id="heroes-container">
+          <p>Загрузка героев...</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="news">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Новости</p>
+          <h2>Лента из backend API</h2>
+        </div>
+
+        <div class="timeline" id="news-container">
+          <p>Загрузка новостей...</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="access">
+      <div class="container cta">
+        <div>
+          <p class="eyebrow">Доступ</p>
+          <h2>Подготовим интерфейс для будущей интеграции</h2>
+          <p>
+            Позже здесь можно разместить форму регистрации, поиск по героям, фильтры,
+            комментарии и административную панель.
+          </p>
+        </div>
+
+        <a class="btn btn--primary" href="#main">Вернуться наверх</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="hero-modal" aria-hidden="true">
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal__close" type="button" aria-label="Закрыть" data-close-modal>×</button>
+      <h3 id="modal-title">Герой</h3>
+      <p id="modal-text">
+        Здесь будет отображаться подробная информация о герое.
+      </p>
+    </div>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
